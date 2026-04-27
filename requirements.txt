@@ -1,0 +1,13 @@
+﻿jupyterlab
+ipykernel
+notebook
+nbformat
+nbclient
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+duckdb
+yfinance
+python-dotenv
